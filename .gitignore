@@ -1,8 +1,7 @@
-echo node_modules/ > .gitignore
-echo artifacts/ >> .gitignore
-echo cache/ >> .gitignore
-echo coverage/ >> .gitignore
-echo .env >> .gitignore
-echo .vscode/ >> .gitignore
-echo *.log >> .gitignore
-echo package-lock.json >> .gitignore
+node_modules/ 
+artifacts/ 
+cache/ 
+coverage/ 
+.env 
+.vscode/ 
+*.log 
