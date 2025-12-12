@@ -1,7 +1,7 @@
-node_modules/ 
-artifacts/ 
-cache/ 
-coverage/ 
-.env 
-.vscode/ 
-*.log 
+echo "node_modules/
+artifacts/
+cache/
+coverage/
+typechain/
+.env
+*.log" > .gitignore
